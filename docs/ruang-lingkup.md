@@ -24,11 +24,22 @@ Pengelola kantin dapat melihat laporan penjualan harian dan menyaring laporan be
 
 ## 3. Fitur yang Tidak Termasuk dalam Ruang Lingkup (Out of Scope)
 
+
 ### 3.1 Layanan Pengantaran Makanan
+
 KantinKita tidak menyediakan layanan pengantaran makanan ke lokasi mahasiswa.
 
+**Alasan dikecualikan:**
+
+Fitur pengantaran makanan tidak dimasukkan ke dalam ruang lingkup karena fokus utama KantinKita adalah pemesanan dan pengambilan makanan secara langsung di stan kantin. Selain itu, layanan pengantaran membutuhkan pengelolaan kurir, biaya operasional, dan sistem pelacakan yang dapat meningkatkan kompleksitas pengembangan.
+
 ### 3.2 Integrasi dengan Aplikasi Pihak Ketiga
+
 Sistem belum mencakup integrasi otomatis dengan aplikasi pesan antar atau platform eksternal lainnya.
+
+**Alasan dikecualikan:**
+
+Integrasi dengan platform eksternal membutuhkan kerja sama dan konfigurasi API dari pihak ketiga. Fitur tersebut belum menjadi kebutuhan utama pada tahap awal pengembangan KantinKita.
 
 ## 4. Batasan Proyek
 
