@@ -1,16 +1,18 @@
 # uts-kantnkita-24312046
 Sistem Informasi Pemesanan dan Pengelolaan Kantin Kampus
 
-Tujuan Proyek
+# Tujuan Proyek
 KantinKita merupakan proyek pengembangan sistem informasi yang bertujuan mempermudah proses pemesanan makanan dan minuman di lingkungan kampus. Sistem ini membantu mahasiswa melakukan preorder, membantu kasir mencatat transaksi, serta membantu pemilik stan mengelola menu dan stok.
-Permasalahan Pengguna
+
+# Permasalahan Pengguna
 Beberapa permasalahan yang ingin diselesaikan melalui KantinKita:
 Mahasiswa harus mengantre untuk mengetahui dan memesan menu.
 Informasi harga dan ketersediaan menu belum terpusat.
 Kasir membutuhkan pencatatan transaksi yang lebih terstruktur.
 Mahasiswa kesulitan mengetahui status pesanan.
 Pemilik stan membutuhkan pengelolaan stok dan laporan penjualan yang lebih praktis.
-Ruang Lingkup Proyek
+
+# Ruang Lingkup Proyek
 Fitur utama yang direncanakan:
 Login kasir dan pengelolaan pengguna.
 Melihat, mencari, dan menampilkan harga menu.
@@ -22,12 +24,14 @@ Pengelolaan menu dan stok.
 Laporan penjualan harian.
 Riwayat transaksi dan pesanan.
 Penanganan gangguan koneksi.
-Pengguna Sistem
+
+# Pengguna Sistem
 Mahasiswa: melihat menu, melakukan preorder, memilih waktu pengambilan, dan melihat riwayat pesanan.
 Kasir: mengelola transaksi, pembayaran, dan status pesanan.
 Pemilik Stan: mengelola menu dan ketersediaan stok.
 Pengelola: melihat dan menyaring laporan penjualan.
-Daftar Berkas Repository
+
+# Daftar Berkas Repository
 uts-kantinkita-kodepeserta/
 ├── README.md
 └── docs/
@@ -44,6 +48,31 @@ GitHub
 Markdown
 GitHub Issues
 GitHub Labels
+
+# Cara Menggunakan Repository
+
+Repository ini digunakan sebagai tempat penyimpanan dokumentasi perencanaan dan pengembangan proyek KantinKita.
+
+Untuk mendapatkan salinan repository:
+
+```bash
+git clone https://github.com/renosaputro/uts-kantnkita-24312046.git
+```
+
+Masuk ke folder proyek:
+
+```bash
+cd uts-kantinkita-kodepeserta
+```
+
+Buka menggunakan Visual Studio Code:
+
+```bash
+code .
+```
+
+Dokumentasi proyek dapat dibaca melalui folder `docs`.
+
 Status Proyek
 Proyek berada pada tahap perencanaan, pendokumentasian kebutuhan, dan pengelolaan pekerjaan menggunakan GitHub.
 
